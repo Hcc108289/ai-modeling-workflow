@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>贴墙收纳盒 · AI 建模工作流</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121b22;color:#edf4f4;font:1.05rem/1.6 system-ui,sans-serif}main{max-width:940px;margin:auto;padding:2.7rem 1.2rem}h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.2em 0}h2{font-size:1.3rem}p{margin:.5em 0 1em;color:#c1cfd0}.eyebrow,a{color:#a0e2d1}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}article{border:1px solid #344953;border-radius:1rem;padding:1rem;background:#192831}img{display:block;width:100%;border-radius:.55rem;background:#dde9e9}a{overflow-wrap:anywhere}small{display:block;margin-top:1.1rem;color:#bac8cb}@media(max-width:730px){.grid{grid-template-columns:1fr}main{padding-top:1.5rem}}
+</style>
+<main>
+<div class="eyebrow">离线示例 · Blender 实际渲染</div>
+<h1>转到背面，才发现贴不上墙。</h1>
+<p>目标厚度 87 毫米。卡扣突出 18 毫米，搬回背板内，再导出一次，用空白 Blender 重开。</p>
+<section class="grid" aria-label="收纳盒三个版本">
+<article>
+<img src="01-before.webp" alt="改前背面：两枚卡扣突出于背板">
+<h2>改前 · 105 mm</h2>
+<p>背面卡扣凸出。</p>
+<a download href="01-before.glb">下载改前 GLB</a>
+</article>
+<article>
+<img src="02-fixed.webp" alt="改后同机位：卡扣移入背板内侧">
+<h2>修正 · 87 mm</h2>
+<p>回到目标厚度。</p>
+<a download href="02-fixed.glb">下载修正 GLB</a>
+</article>
+<article>
+<img src="03-wide.webp" alt="青绿色加宽版的正面">
+<h2>加宽 · 336 mm</h2>
+<p>比修正版宽 40%，厚度不变。</p>
+<a download href="03-wide.glb">下载加宽 GLB</a>
+</article>
+</section>
+<small>图像是静态预览，不是交互模型。可用 Blender 打开下载的 GLB。尺寸是数字模型检查结果，不代表真实墙面安装或打印结果。</small>
+</main>
